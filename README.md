@@ -9,4 +9,7 @@ I design and code websites and web apps from scratch: business sites, online sho
 - 📸 [@stackcraft.development](https://www.instagram.com/stackcraft.development/) on Instagram
 - 📫 stackcraftdevelopment@gmail.com
 
-See the work in [sample-projects](https://github.com/Stackcraft-Development/sample-projects).
+### Websites I've worked on
+
+- **[4K Jenga Group (PTY) LTD](https://www.4kjengagroup.co.za/)** · client project, infrastructure and ICT: a brand-led launch page with a live countdown
+- **[Five sample projects](https://github.com/Stackcraft-Development/sample-projects)** · a restaurant, a gym, real estate, fashion and a law firm, each showing different features
